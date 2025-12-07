@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+mcp
+playwright
+streamlit
+google-generativeai
+python-dotenv
+httpx
